@@ -1,0 +1,40 @@
+PROJECT NAME: Cozy-Snake-Game
+
+LINKS
+- Project link (demo / live / drive / video): TODO - add GitHub Pages link after the repo is published
+- LinkedIn post: https://lnkd.in/p/gR3WaQfp
+
+LINKEDIN POST (original text, paste as is):
+<<<
+They told me Cybersecurity was all about firewalls and threat hunting.
+But the best way to defend a system? Learn exactly how to build one from scratch. 🛠️
+While deep in the middle of my Cybersecurity course, I decided to take a "creative detour."
+I wanted to see how quickly I could go from an idea to a fully functional game using the power of AI.
+The result: "Cozy Garden Snake" 🐍🌿
+I didn't do this alone. I teamed up with two of the best "interns" in the world:
+Claude AI: Handled the logic, the HTML structure, and the CSS styling.
+Suno AI: Composed the lo-fi garden vibes to make the experience truly "cozy."
+It's easy to get overwhelmed by a massive certification or a complex course.
+But projects like this remind me why I started this journey: To understand the intersection of code, logic, and security.
+My Cybersecurity course is still ongoing, and there is a lot more to learn. But if I can build this in a few hours with AI, the possibilities for automated security tools and ethical hacking scripts are endless.
+The lesson? Don't just study. Build.
+It's the fastest way to turn knowledge into a skill.
+>>>
+
+EXTRA NOTES (optional):
+- Project file: cozy-garden-snake.html (single self-contained file, no install or build step)
+- Description: a relaxing, garden-themed take on the classic Snake game, with soft pastel visuals and lo-fi music
+- Tech stack: HTML, CSS, vanilla JavaScript (Canvas for the game, Web Audio API fallback for music, localStorage for saving progress). Font: Nunito (Google Fonts)
+- Features:
+  - 16x16 grid, snake speeds up slowly as it grows
+  - Four garden foods worth different points: apple (1), mushroom (2), vegetable (3), berry (5)
+  - Name entry, best score, and a daily check-in streak with a 7-day calendar
+  - Pause and New game buttons
+  - Separate lo-fi music for the menu and for gameplay, with a volume slider
+  - Keyboard controls (arrow keys, Space to pause) and an on-screen D-pad for mobile
+- How to run: download cozy-garden-snake.html and open it in any modern browser. Music is embedded in the file, so no other files are needed
+- Credits: game code written with Claude AI; music composed with Suno AI
+- File size is about 11 MB because the two music tracks are embedded inside the HTML
+- Please rename the file to index.html in the repo and enable GitHub Pages so the game can be played online, then put that link in the README
+- License: MIT for the code
+- Do not include any local file paths (like file:///C:/Users/...) in the README
